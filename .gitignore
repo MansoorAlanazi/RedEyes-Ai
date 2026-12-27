@@ -1,0 +1,53 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large model weights & local downloads
+*.pt
+*.pth
+*.onnx
+*.bin
+assets/kokoro/
+
+# 3D source files & raw synthetic assets
+data/blender/
+*.blend
+*.blend1
+*.glb
+*.fbx
+
+# Rendered outputs, raw video & audio files
+outputs/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+
+# Local databases, logs & temporary scripts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+rename_project.py
+data/references/
+runs/
+bus.jpg
+overlay_preview_clean.png
+.venv/
+*.db
+*.sqlite
+*.sqlite3

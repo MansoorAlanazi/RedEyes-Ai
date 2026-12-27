@@ -6,8 +6,15 @@
 
 A personal awareness project that turns ready-made computer vision tools into a short cinematic story: **one target hidden in an army of identical clones, exposed by a single detail, his red eyes.**
 
-<!-- Paste the GitHub video link on its own line below -->
-VIDEO_URL
+
+
+
+
+https://github.com/user-attachments/assets/5786810b-e669-40fc-9dac-cfe4d1f2f70c
+
+
+
+
 
 ## Why I made this
 

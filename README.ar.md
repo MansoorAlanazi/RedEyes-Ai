@@ -1,7 +1,6 @@
 # RedEyes-Ai
 
-[English](README.md)
-
+[English](https://github.com/MansoorAlanazi/RedEyes-Ai/blob/main/README.md)
 > بياناتك تدل عليك.. لا تكون مثل ويسكر.
 
 مشروع شخصي توعوي يوظّف أدوات رؤية حاسوبية جاهزة داخل قصة قصيرة: هدف واحد يختبئ وسط جيش من النسخ المتطابقة، ويكشفه تفصيل واحد، عيونه الحمراء.

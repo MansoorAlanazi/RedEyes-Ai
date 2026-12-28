@@ -1,6 +1,6 @@
 # RedEyes-Ai
 
-[العربية](README.ar.md)
+[العربية](https://github.com/MansoorAlanazi/RedEyes-Ai/blob/main/README.ar.md)
 > Your data gives you away. Don't be like Wesker.
 
 A personal awareness project using ready-made computer vision tools to tell a short story: one target hiding in an army of identical clones, exposed by a single detail, his red eyes.

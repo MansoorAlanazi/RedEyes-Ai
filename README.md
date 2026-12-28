@@ -9,9 +9,7 @@ A personal awareness project that turns ready-made computer vision tools into a 
 
 
 
-
-https://github.com/user-attachments/assets/5786810b-e669-40fc-9dac-cfe4d1f2f70c
-
+https://github.com/user-attachments/assets/8c4f9072-2093-43a4-8b24-e2d7d6542e0a
 
 
 
